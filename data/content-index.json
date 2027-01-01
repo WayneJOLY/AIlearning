@@ -1,1 +1,997 @@
-[]
+[
+  {
+    "id": "article-01",
+    "slug": "article-01",
+    "title": "Apprendre avec l’IA sans perdre le fil",
+    "description": "Expliquer une notion sans consulter le support",
+    "type": "article",
+    "status": "published",
+    "language": "fr",
+    "author": "Konbit AI",
+    "categories": [
+      10,
+      11
+    ],
+    "subcategories": [
+      10
+    ],
+    "profiles": [
+      "Débutants",
+      "Éducation"
+    ],
+    "level": "Débutant",
+    "tools": [
+      "Assistant conversationnel"
+    ],
+    "objectives": [
+      "Réviser"
+    ],
+    "minutes": 20,
+    "sources": [
+      "https://apiv3.educationendowmentfoundation.org.uk/16-19/developing-independent-learners/metacognition-and-self-regulation",
+      "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle"
+    ],
+    "reviewed": null,
+    "downloads": [
+      "pdf",
+      "docx",
+      "md",
+      "txt"
+    ],
+    "downloadBytes": {
+      "pdf": 3589,
+      "docx": 11465,
+      "md": 1247,
+      "txt": 1242
+    },
+    "image": null,
+    "cover": "covers/article.webp",
+    "alt": "",
+    "pending": null
+  },
+  {
+    "id": "article-02",
+    "slug": "article-02",
+    "title": "Choisir un outil pour étudier ou enseigner",
+    "description": "Choisir un support en fonction du travail attendu",
+    "type": "article",
+    "status": "published",
+    "language": "fr",
+    "author": "Konbit AI",
+    "categories": [
+      10,
+      11
+    ],
+    "subcategories": [
+      10
+    ],
+    "profiles": [
+      "Débutants",
+      "Éducation"
+    ],
+    "level": "Débutant",
+    "tools": [
+      "NotebookLM"
+    ],
+    "objectives": [
+      "Réviser"
+    ],
+    "minutes": 20,
+    "sources": [
+      "https://support.google.com/gemininotebook/answer/16215270?hl=fr",
+      "https://support.google.com/a/users/answer/10665800"
+    ],
+    "reviewed": null,
+    "downloads": [
+      "pdf",
+      "docx",
+      "md",
+      "txt"
+    ],
+    "downloadBytes": {
+      "pdf": 3387,
+      "docx": 11315,
+      "md": 1090,
+      "txt": 1085
+    },
+    "image": null,
+    "cover": "covers/article.webp",
+    "alt": "",
+    "pending": null
+  },
+  {
+    "id": "article-03",
+    "slug": "article-03",
+    "title": "Des notes dispersées à une fiche réutilisable",
+    "description": "Retrouver une décision et sa justification à partir de ses notes",
+    "type": "article",
+    "status": "published",
+    "language": "fr",
+    "author": "Konbit AI",
+    "categories": [
+      10,
+      11
+    ],
+    "subcategories": [
+      10
+    ],
+    "profiles": [
+      "Débutants",
+      "Éducation"
+    ],
+    "level": "Débutant",
+    "tools": [
+      "Assistant conversationnel"
+    ],
+    "objectives": [
+      "Organiser"
+    ],
+    "minutes": 20,
+    "sources": [],
+    "reviewed": null,
+    "downloads": [
+      "pdf",
+      "docx",
+      "md",
+      "txt"
+    ],
+    "downloadBytes": {
+      "pdf": 2815,
+      "docx": 11075,
+      "md": 962,
+      "txt": 960
+    },
+    "image": null,
+    "cover": "covers/article.webp",
+    "alt": "",
+    "pending": null
+  },
+  {
+    "id": "course-17",
+    "slug": "course-17",
+    "title": "Apprendre à apprendre avec l’IA",
+    "description": "Préparer une séance autonome et en mesurer le résultat",
+    "type": "course",
+    "status": "published",
+    "language": "fr",
+    "author": "Konbit AI",
+    "categories": [
+      10,
+      11
+    ],
+    "subcategories": [
+      10
+    ],
+    "profiles": [
+      "Débutants",
+      "Éducation"
+    ],
+    "level": "Débutant",
+    "tools": [
+      "NotebookLM"
+    ],
+    "objectives": [
+      "Réviser"
+    ],
+    "minutes": 25,
+    "sources": [
+      "https://apiv3.educationendowmentfoundation.org.uk/16-19/developing-independent-learners/metacognition-and-self-regulation",
+      "https://support.google.com/gemininotebook/answer/16215270?hl=fr",
+      "https://spaceplace.nasa.gov/seasons/en/"
+    ],
+    "reviewed": null,
+    "downloads": [],
+    "downloadBytes": {},
+    "image": null,
+    "cover": "covers/course.webp",
+    "alt": "",
+    "pending": null
+  },
+  {
+    "id": "prompt-07",
+    "slug": "prompt-07",
+    "title": "Planifier un apprentissage",
+    "description": "Obtenir un calendrier réaliste",
+    "type": "prompt",
+    "status": "published",
+    "language": "fr",
+    "author": "Konbit AI",
+    "categories": [
+      10,
+      11,
+      2
+    ],
+    "subcategories": [
+      10
+    ],
+    "profiles": [
+      "Débutants",
+      "Éducation"
+    ],
+    "level": "Débutant",
+    "tools": [
+      "Assistant conversationnel"
+    ],
+    "objectives": [
+      "Organiser"
+    ],
+    "minutes": 5,
+    "sources": [],
+    "reviewed": null,
+    "downloads": [],
+    "downloadBytes": {},
+    "image": null,
+    "cover": "covers/prompt.webp",
+    "alt": "",
+    "pending": null
+  },
+  {
+    "id": "prompt-08",
+    "slug": "prompt-08",
+    "title": "Résumer un document",
+    "description": "Préserver les réserves de l’auteur",
+    "type": "prompt",
+    "status": "published",
+    "language": "fr",
+    "author": "Konbit AI",
+    "categories": [
+      10,
+      11,
+      2
+    ],
+    "subcategories": [
+      10
+    ],
+    "profiles": [
+      "Débutants",
+      "Éducation"
+    ],
+    "level": "Débutant",
+    "tools": [
+      "Assistant conversationnel"
+    ],
+    "objectives": [
+      "Réviser"
+    ],
+    "minutes": 5,
+    "sources": [],
+    "reviewed": null,
+    "downloads": [],
+    "downloadBytes": {},
+    "image": null,
+    "cover": "covers/prompt.webp",
+    "alt": "",
+    "pending": null
+  },
+  {
+    "id": "prompt-09",
+    "slug": "prompt-09",
+    "title": "Dessiner une carte mentale",
+    "description": "Hiérarchiser les notions",
+    "type": "prompt",
+    "status": "published",
+    "language": "fr",
+    "author": "Konbit AI",
+    "categories": [
+      10,
+      11,
+      2
+    ],
+    "subcategories": [
+      10
+    ],
+    "profiles": [
+      "Débutants",
+      "Éducation"
+    ],
+    "level": "Débutant",
+    "tools": [
+      "Assistant conversationnel"
+    ],
+    "objectives": [
+      "Réviser"
+    ],
+    "minutes": 5,
+    "sources": [],
+    "reviewed": null,
+    "downloads": [],
+    "downloadBytes": {},
+    "image": null,
+    "cover": "covers/prompt.webp",
+    "alt": "",
+    "pending": null
+  },
+  {
+    "id": "prompt-10",
+    "slug": "prompt-10",
+    "title": "Préparer un exposé",
+    "description": "Organiser une prise de parole",
+    "type": "prompt",
+    "status": "published",
+    "language": "fr",
+    "author": "Konbit AI",
+    "categories": [
+      10,
+      11,
+      2
+    ],
+    "subcategories": [
+      10
+    ],
+    "profiles": [
+      "Débutants",
+      "Éducation"
+    ],
+    "level": "Débutant",
+    "tools": [
+      "Assistant conversationnel"
+    ],
+    "objectives": [
+      "Réviser"
+    ],
+    "minutes": 5,
+    "sources": [],
+    "reviewed": null,
+    "downloads": [],
+    "downloadBytes": {},
+    "image": null,
+    "cover": "covers/prompt.webp",
+    "alt": "",
+    "pending": null
+  },
+  {
+    "id": "prompt-11",
+    "slug": "prompt-11",
+    "title": "Fabriquer des fiches de révision",
+    "description": "Créer des questions indépendantes",
+    "type": "prompt",
+    "status": "published",
+    "language": "fr",
+    "author": "Konbit AI",
+    "categories": [
+      10,
+      11,
+      2
+    ],
+    "subcategories": [
+      10
+    ],
+    "profiles": [
+      "Débutants",
+      "Éducation"
+    ],
+    "level": "Débutant",
+    "tools": [
+      "Assistant conversationnel"
+    ],
+    "objectives": [
+      "Réviser"
+    ],
+    "minutes": 5,
+    "sources": [],
+    "reviewed": null,
+    "downloads": [],
+    "downloadBytes": {},
+    "image": null,
+    "cover": "covers/prompt.webp",
+    "alt": "",
+    "pending": null
+  },
+  {
+    "id": "prompt-12",
+    "slug": "prompt-12",
+    "title": "Comprendre une notion complexe",
+    "description": "Tester une analogie",
+    "type": "prompt",
+    "status": "published",
+    "language": "fr",
+    "author": "Konbit AI",
+    "categories": [
+      10,
+      11,
+      2
+    ],
+    "subcategories": [
+      10
+    ],
+    "profiles": [
+      "Débutants",
+      "Éducation"
+    ],
+    "level": "Débutant",
+    "tools": [
+      "Assistant conversationnel"
+    ],
+    "objectives": [
+      "Réviser"
+    ],
+    "minutes": 5,
+    "sources": [],
+    "reviewed": null,
+    "downloads": [],
+    "downloadBytes": {},
+    "image": null,
+    "cover": "covers/prompt.webp",
+    "alt": "",
+    "pending": null
+  },
+  {
+    "id": "prompt-13",
+    "slug": "prompt-13",
+    "title": "Préparer un examen",
+    "description": "Identifier ses lacunes",
+    "type": "prompt",
+    "status": "published",
+    "language": "fr",
+    "author": "Konbit AI",
+    "categories": [
+      10,
+      11,
+      2
+    ],
+    "subcategories": [
+      10
+    ],
+    "profiles": [
+      "Débutants",
+      "Éducation"
+    ],
+    "level": "Débutant",
+    "tools": [
+      "Assistant conversationnel"
+    ],
+    "objectives": [
+      "Réviser"
+    ],
+    "minutes": 5,
+    "sources": [],
+    "reviewed": null,
+    "downloads": [],
+    "downloadBytes": {},
+    "image": null,
+    "cover": "covers/prompt.webp",
+    "alt": "",
+    "pending": null
+  },
+  {
+    "id": "prompt-14",
+    "slug": "prompt-14",
+    "title": "Construire un quiz progressif",
+    "description": "Recevoir un retour ciblé",
+    "type": "prompt",
+    "status": "published",
+    "language": "fr",
+    "author": "Konbit AI",
+    "categories": [
+      10,
+      11,
+      2
+    ],
+    "subcategories": [
+      10
+    ],
+    "profiles": [
+      "Débutants",
+      "Éducation"
+    ],
+    "level": "Débutant",
+    "tools": [
+      "Assistant conversationnel"
+    ],
+    "objectives": [
+      "Réviser"
+    ],
+    "minutes": 5,
+    "sources": [],
+    "reviewed": null,
+    "downloads": [],
+    "downloadBytes": {},
+    "image": null,
+    "cover": "covers/prompt.webp",
+    "alt": "",
+    "pending": null
+  },
+  {
+    "id": "prompt-15",
+    "slug": "prompt-15",
+    "title": "Organiser sa semaine",
+    "description": "Respecter les contraintes horaires",
+    "type": "prompt",
+    "status": "published",
+    "language": "fr",
+    "author": "Konbit AI",
+    "categories": [
+      10,
+      11,
+      2
+    ],
+    "subcategories": [
+      10
+    ],
+    "profiles": [
+      "Débutants",
+      "Éducation"
+    ],
+    "level": "Débutant",
+    "tools": [
+      "Assistant conversationnel"
+    ],
+    "objectives": [
+      "Organiser"
+    ],
+    "minutes": 5,
+    "sources": [],
+    "reviewed": null,
+    "downloads": [],
+    "downloadBytes": {},
+    "image": null,
+    "cover": "covers/prompt.webp",
+    "alt": "",
+    "pending": null
+  },
+  {
+    "id": "prompt-16",
+    "slug": "prompt-16",
+    "title": "Transformer une transcription en cours",
+    "description": "Extraire des leçons vérifiables",
+    "type": "prompt",
+    "status": "published",
+    "language": "fr",
+    "author": "Konbit AI",
+    "categories": [
+      10,
+      11,
+      2
+    ],
+    "subcategories": [
+      10
+    ],
+    "profiles": [
+      "Débutants",
+      "Éducation"
+    ],
+    "level": "Débutant",
+    "tools": [
+      "Assistant conversationnel"
+    ],
+    "objectives": [
+      "Réviser"
+    ],
+    "minutes": 5,
+    "sources": [],
+    "reviewed": null,
+    "downloads": [],
+    "downloadBytes": {},
+    "image": null,
+    "cover": "covers/prompt.webp",
+    "alt": "",
+    "pending": null
+  },
+  {
+    "id": "prompt-21",
+    "slug": "prompt-21",
+    "title": "Stickers chibi en 3D",
+    "description": "Six expressions en version chibi, de la joie au câlin avec un cœur.",
+    "type": "prompt",
+    "status": "published",
+    "language": "fr",
+    "bodyLanguage": "en",
+    "author": "Konbit AI",
+    "categories": [
+      3
+    ],
+    "subcategories": [],
+    "profiles": [
+      "Débutants",
+      "Créateurs"
+    ],
+    "level": "Débutant",
+    "tools": [],
+    "objectives": [
+      "Créer"
+    ],
+    "minutes": 5,
+    "sources": [],
+    "reviewed": null,
+    "downloads": [],
+    "downloadBytes": {},
+    "image": null,
+    "example": "covers/prompt-21.webp",
+    "alt": "",
+    "pending": null
+  },
+  {
+    "id": "prompt-22",
+    "slug": "prompt-22",
+    "title": "Stickers de mascotte de marque",
+    "description": "Six scènes de travail avec une mascotte 3D aux couleurs de votre marque.",
+    "type": "prompt",
+    "status": "published",
+    "language": "fr",
+    "bodyLanguage": "en",
+    "author": "Konbit AI",
+    "categories": [
+      3
+    ],
+    "subcategories": [],
+    "profiles": [
+      "Débutants",
+      "Créateurs"
+    ],
+    "level": "Débutant",
+    "tools": [],
+    "objectives": [
+      "Créer"
+    ],
+    "minutes": 5,
+    "sources": [],
+    "reviewed": null,
+    "downloads": [],
+    "downloadBytes": {},
+    "image": null,
+    "example": "covers/prompt-22.webp",
+    "alt": "",
+    "pending": null
+  },
+  {
+    "id": "prompt-23",
+    "slug": "prompt-23",
+    "title": "Stickers d’illustration de mode",
+    "description": "Six silhouettes en pied, avec des tenues et des accessoires dans un style éditorial.",
+    "type": "prompt",
+    "status": "published",
+    "language": "fr",
+    "bodyLanguage": "en",
+    "author": "Konbit AI",
+    "categories": [
+      3
+    ],
+    "subcategories": [],
+    "profiles": [
+      "Débutants",
+      "Créateurs"
+    ],
+    "level": "Débutant",
+    "tools": [],
+    "objectives": [
+      "Créer"
+    ],
+    "minutes": 5,
+    "sources": [],
+    "reviewed": null,
+    "downloads": [],
+    "downloadBytes": {},
+    "image": null,
+    "example": "covers/prompt-23.webp",
+    "alt": "",
+    "pending": null
+  },
+  {
+    "id": "prompt-24",
+    "slug": "prompt-24",
+    "title": "Stickers de réactions façon BD",
+    "description": "Six expressions en style pop art, avec des contours noirs et des accents rouges.",
+    "type": "prompt",
+    "status": "published",
+    "language": "fr",
+    "bodyLanguage": "en",
+    "author": "Konbit AI",
+    "categories": [
+      3
+    ],
+    "subcategories": [],
+    "profiles": [
+      "Débutants",
+      "Créateurs"
+    ],
+    "level": "Débutant",
+    "tools": [],
+    "objectives": [
+      "Créer"
+    ],
+    "minutes": 5,
+    "sources": [],
+    "reviewed": null,
+    "downloads": [],
+    "downloadBytes": {},
+    "image": null,
+    "example": "covers/prompt-24.webp",
+    "alt": "",
+    "pending": null
+  },
+  {
+    "id": "prompt-25",
+    "slug": "prompt-25",
+    "title": "Stickers 3D d’un animal de compagnie",
+    "description": "Six expressions illustrées qui reprennent les traits reconnaissables de votre animal.",
+    "type": "prompt",
+    "status": "published",
+    "language": "fr",
+    "bodyLanguage": "en",
+    "author": "Konbit AI",
+    "categories": [
+      3
+    ],
+    "subcategories": [],
+    "profiles": [
+      "Débutants",
+      "Créateurs"
+    ],
+    "level": "Débutant",
+    "tools": [],
+    "objectives": [
+      "Créer"
+    ],
+    "minutes": 5,
+    "sources": [],
+    "reviewed": null,
+    "downloads": [],
+    "downloadBytes": {},
+    "image": null,
+    "example": "covers/prompt-25.webp",
+    "alt": "",
+    "pending": null
+  },
+  {
+    "id": "resource-18",
+    "slug": "resource-18",
+    "title": "Carnet pratique pour NotebookLM",
+    "description": "Documenter une séance de recherche",
+    "type": "resource",
+    "status": "published",
+    "language": "fr",
+    "author": "Konbit AI",
+    "categories": [
+      10,
+      11
+    ],
+    "subcategories": [
+      10
+    ],
+    "profiles": [
+      "Débutants",
+      "Éducation"
+    ],
+    "level": "Débutant",
+    "tools": [
+      "NotebookLM"
+    ],
+    "objectives": [
+      "Réviser"
+    ],
+    "minutes": 25,
+    "sources": [
+      "https://support.google.com/gemininotebook/answer/16215270?hl=fr"
+    ],
+    "reviewed": null,
+    "downloads": [
+      "pdf",
+      "docx",
+      "md",
+      "txt"
+    ],
+    "downloadBytes": {
+      "pdf": 2638,
+      "docx": 10943,
+      "md": 574,
+      "txt": 569
+    },
+    "image": null,
+    "cover": "covers/resource.webp",
+    "alt": "",
+    "pending": null
+  },
+  {
+    "id": "resource-19",
+    "slug": "resource-19",
+    "title": "Mon plan de travail sur sept jours",
+    "description": "Planifier puis corriger une semaine de travail",
+    "type": "resource",
+    "status": "published",
+    "language": "fr",
+    "author": "Konbit AI",
+    "categories": [
+      10,
+      11
+    ],
+    "subcategories": [
+      10
+    ],
+    "profiles": [
+      "Débutants",
+      "Éducation"
+    ],
+    "level": "Débutant",
+    "tools": [
+      "Assistant conversationnel"
+    ],
+    "objectives": [
+      "Organiser"
+    ],
+    "minutes": 25,
+    "sources": [
+      "https://apiv3.educationendowmentfoundation.org.uk/16-19/developing-independent-learners/metacognition-and-self-regulation"
+    ],
+    "reviewed": null,
+    "downloads": [
+      "pdf",
+      "docx",
+      "md",
+      "txt"
+    ],
+    "downloadBytes": {
+      "pdf": 2700,
+      "docx": 11010,
+      "md": 620,
+      "txt": 615
+    },
+    "image": null,
+    "cover": "covers/resource.webp",
+    "alt": "",
+    "pending": null
+  },
+  {
+    "id": "resource-20",
+    "slug": "resource-20",
+    "title": "Six consignes pour mieux réviser",
+    "description": "Varier les activités de révision",
+    "type": "resource",
+    "status": "published",
+    "language": "fr",
+    "author": "Konbit AI",
+    "categories": [
+      10,
+      11
+    ],
+    "subcategories": [
+      10
+    ],
+    "profiles": [
+      "Débutants",
+      "Éducation"
+    ],
+    "level": "Débutant",
+    "tools": [
+      "Assistant conversationnel"
+    ],
+    "objectives": [
+      "Réviser"
+    ],
+    "minutes": 35,
+    "sources": [],
+    "reviewed": null,
+    "downloads": [
+      "pdf",
+      "docx",
+      "md",
+      "txt"
+    ],
+    "downloadBytes": {
+      "pdf": 2465,
+      "docx": 10903,
+      "md": 644,
+      "txt": 642
+    },
+    "image": null,
+    "cover": "covers/resource.webp",
+    "alt": "",
+    "pending": null
+  },
+  {
+    "id": "tutorial-04",
+    "slug": "tutorial-04",
+    "title": "Étudier un sujet avec NotebookLM",
+    "description": "Construire une réponse justifiée par deux passages",
+    "type": "tutorial",
+    "status": "published",
+    "language": "fr",
+    "author": "Konbit AI",
+    "categories": [
+      10,
+      11
+    ],
+    "subcategories": [
+      10
+    ],
+    "profiles": [
+      "Débutants",
+      "Éducation"
+    ],
+    "level": "Débutant",
+    "tools": [
+      "NotebookLM"
+    ],
+    "objectives": [
+      "Réviser"
+    ],
+    "minutes": 20,
+    "sources": [
+      "https://support.google.com/gemininotebook/answer/16215270?hl=fr"
+    ],
+    "reviewed": null,
+    "downloads": [],
+    "downloadBytes": {},
+    "image": null,
+    "cover": "covers/tutorial.webp",
+    "alt": "",
+    "pending": null
+  },
+  {
+    "id": "tutorial-05",
+    "slug": "tutorial-05",
+    "title": "Préparer une présentation avec un assistant et Google Slides",
+    "description": "Créer un exposé de trois diapositives",
+    "type": "tutorial",
+    "status": "published",
+    "language": "fr",
+    "author": "Konbit AI",
+    "categories": [
+      10,
+      11
+    ],
+    "subcategories": [
+      10
+    ],
+    "profiles": [
+      "Débutants",
+      "Éducation"
+    ],
+    "level": "Débutant",
+    "tools": [
+      "Google Slides"
+    ],
+    "objectives": [
+      "Réviser"
+    ],
+    "minutes": 20,
+    "sources": [
+      "https://support.google.com/a/users/answer/10665800"
+    ],
+    "reviewed": null,
+    "downloads": [],
+    "downloadBytes": {},
+    "image": null,
+    "cover": "covers/tutorial.webp",
+    "alt": "",
+    "pending": null
+  },
+  {
+    "id": "tutorial-06",
+    "slug": "tutorial-06",
+    "title": "Transformer un document en carte mentale",
+    "description": "Construire une carte vérifiable à trois branches",
+    "type": "tutorial",
+    "status": "published",
+    "language": "fr",
+    "author": "Konbit AI",
+    "categories": [
+      10,
+      11
+    ],
+    "subcategories": [
+      10
+    ],
+    "profiles": [
+      "Débutants",
+      "Éducation"
+    ],
+    "level": "Débutant",
+    "tools": [
+      "NotebookLM"
+    ],
+    "objectives": [
+      "Réviser"
+    ],
+    "minutes": 20,
+    "sources": [
+      "https://support.google.com/gemininotebook/answer/16212283?hl=fr"
+    ],
+    "reviewed": null,
+    "downloads": [],
+    "downloadBytes": {},
+    "image": null,
+    "cover": "covers/tutorial.webp",
+    "alt": "",
+    "pending": null
+  }
+]

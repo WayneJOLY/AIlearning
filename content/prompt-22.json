@@ -1,0 +1,31 @@
+{
+  "id": "prompt-22",
+  "slug": "prompt-22",
+  "title": "Stickers de mascotte de marque",
+  "description": "Six scènes de travail avec une mascotte 3D aux couleurs de votre marque.",
+  "type": "prompt",
+  "status": "published",
+  "language": "fr",
+  "bodyLanguage": "en",
+  "author": "Konbit AI",
+  "categories": [
+    3
+  ],
+  "subcategories": [],
+  "profiles": [
+    "Débutants",
+    "Créateurs"
+  ],
+  "level": "Débutant",
+  "tools": [],
+  "objectives": [
+    "Créer"
+  ],
+  "minutes": 5,
+  "body": [
+    "Create six original brand mascot stickers inspired by the person in the uploaded reference photo. Preserve recognizable facial features and hair color. Dress the character in clothing matching the brand palette [insert brand colors]. Show the character working on a laptop, holding a smartphone, celebrating an achievement, presenting an idea, drinking coffee and giving a thumbs-up. Premium 3D illustration, consistent character design, clean white die-cut borders, evenly spaced individual stickers, pure white background, high resolution, no text or watermark."
+  ],
+  "sources": [],
+  "reviewed": null,
+  "downloads": []
+}

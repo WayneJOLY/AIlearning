@@ -1,0 +1,31 @@
+{
+  "id": "prompt-23",
+  "slug": "prompt-23",
+  "title": "Stickers d’illustration de mode",
+  "description": "Six silhouettes en pied, avec des tenues et des accessoires dans un style éditorial.",
+  "type": "prompt",
+  "status": "published",
+  "language": "fr",
+  "bodyLanguage": "en",
+  "author": "Konbit AI",
+  "categories": [
+    3
+  ],
+  "subcategories": [],
+  "profiles": [
+    "Débutants",
+    "Créateurs"
+  ],
+  "level": "Débutant",
+  "tools": [],
+  "objectives": [
+    "Créer"
+  ],
+  "minutes": 5,
+  "body": [
+    "Transform the person in the uploaded photograph into six sophisticated fashion illustration stickers. Preserve recognizable facial features, age, hair color and body proportions. Feature elegant editorial outfits, confident poses, stylish handbags, sunglasses and refined accessories. Luxury fashion sketch aesthetic, delicate linework, sophisticated red, black and white palette, full-body compositions, shoes fully visible, white die-cut outlines, individually separated stickers on a clean white background. Ultra-sharp details, no text or watermark."
+  ],
+  "sources": [],
+  "reviewed": null,
+  "downloads": []
+}

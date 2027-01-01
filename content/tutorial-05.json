@@ -1,0 +1,40 @@
+{
+  "id": "tutorial-05",
+  "slug": "tutorial-05",
+  "title": "Préparer une présentation avec un assistant et Google Slides",
+  "description": "Créer un exposé de trois diapositives",
+  "type": "tutorial",
+  "status": "published",
+  "language": "fr",
+  "author": "Konbit AI",
+  "categories": [
+    10,
+    11
+  ],
+  "subcategories": [
+    10
+  ],
+  "profiles": [
+    "Débutants",
+    "Éducation"
+  ],
+  "level": "Débutant",
+  "tools": [
+    "Google Slides"
+  ],
+  "objectives": [
+    "Réviser"
+  ],
+  "minutes": 20,
+  "body": [
+    "Choisissez un public et une décision. Exemple fictif pour une classe. Faut-il ouvrir la bibliothèque le mercredi ? Préparez une note avec les horaires et les demandes recueillies.",
+    "Transmettez cette note anonymisée à un assistant. Demandez trois titres sous forme de phrases, une preuve par titre et une question finale. Interdisez tout chiffre absent du texte.",
+    "Créez une présentation vierge dans Slides. Consacrez une page au besoin, une à la contrainte et une à la proposition. Placez les détails et les sources dans les notes.",
+    "Présentez sans lire les pages. Si la deuxième répète la première, remplacez-la par la contrainte de personnel. Terminez en demandant quel créneau tester."
+  ],
+  "sources": [
+    "https://support.google.com/a/users/answer/10665800"
+  ],
+  "reviewed": null,
+  "downloads": []
+}

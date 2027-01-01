@@ -1,0 +1,36 @@
+{
+  "id": "prompt-14",
+  "slug": "prompt-14",
+  "title": "Construire un quiz progressif",
+  "description": "Recevoir un retour ciblé",
+  "type": "prompt",
+  "status": "published",
+  "language": "fr",
+  "author": "Konbit AI",
+  "categories": [
+    10,
+    11,
+    2
+  ],
+  "subcategories": [
+    10
+  ],
+  "profiles": [
+    "Débutants",
+    "Éducation"
+  ],
+  "level": "Débutant",
+  "tools": [
+    "Assistant conversationnel"
+  ],
+  "objectives": [
+    "Réviser"
+  ],
+  "minutes": 5,
+  "body": [
+    "Crée cinq questions à partir de [texte]. Commence par une question de compréhension. Attends ma réponse puis cite la phrase utile. En cas d’erreur, propose un indice avant de révéler la solution."
+  ],
+  "sources": [],
+  "reviewed": null,
+  "downloads": []
+}

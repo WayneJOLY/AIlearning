@@ -985,7 +985,8 @@ try {
         !detail &&
         o.type === "prompt" &&
         o.categories.includes(Number(photoCategory));
-      const cover = !detail && o.pending ? "covers/" + o.type + ".webp" : null;
+      const cover =
+        !detail && (o.cover || (o.pending && "covers/" + o.type + ".webp"));
       if (o.image || o.example || cover) {
         const img = add(card, "img", "");
         img.src = o.image || o.example || cover;

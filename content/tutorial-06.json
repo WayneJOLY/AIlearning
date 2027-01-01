@@ -1,0 +1,40 @@
+{
+  "id": "tutorial-06",
+  "slug": "tutorial-06",
+  "title": "Transformer un document en carte mentale",
+  "description": "Construire une carte vérifiable à trois branches",
+  "type": "tutorial",
+  "status": "published",
+  "language": "fr",
+  "author": "Konbit AI",
+  "categories": [
+    10,
+    11
+  ],
+  "subcategories": [
+    10
+  ],
+  "profiles": [
+    "Débutants",
+    "Éducation"
+  ],
+  "level": "Débutant",
+  "tools": [
+    "NotebookLM"
+  ],
+  "objectives": [
+    "Réviser"
+  ],
+  "minutes": 20,
+  "body": [
+    "Ajoutez un seul chapitre à votre carnet NotebookLM. Notez son idée centrale, choisissez Carte mentale dans le chat, puis ouvrez la carte dans Studio.",
+    "Ouvrez la carte et dépliez une branche. Relevez les termes exacts et retrouvez-les dans le texte. Si la fonction est indisponible, demandez une liste hiérarchique puis dessinez les liens.",
+    "Recomposez trois branches sur papier. Pour un chapitre sur les plantes, essayez besoins, mécanismes et résultats. Ajoutez un verbe sur chaque lien pour préciser sa signification.",
+    "Masquez le document et expliquez deux liens. Recherchez ensuite un contre-exemple dans le chapitre. Supprimez toute relation que le texte ne permet pas de justifier."
+  ],
+  "sources": [
+    "https://support.google.com/gemininotebook/answer/16212283?hl=fr"
+  ],
+  "reviewed": null,
+  "downloads": []
+}

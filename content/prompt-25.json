@@ -1,0 +1,31 @@
+{
+  "id": "prompt-25",
+  "slug": "prompt-25",
+  "title": "Stickers 3D d’un animal de compagnie",
+  "description": "Six expressions illustrées qui reprennent les traits reconnaissables de votre animal.",
+  "type": "prompt",
+  "status": "published",
+  "language": "fr",
+  "bodyLanguage": "en",
+  "author": "Konbit AI",
+  "categories": [
+    3
+  ],
+  "subcategories": [],
+  "profiles": [
+    "Débutants",
+    "Créateurs"
+  ],
+  "level": "Débutant",
+  "tools": [],
+  "objectives": [
+    "Créer"
+  ],
+  "minutes": 5,
+  "body": [
+    "Transform the pet from the uploaded photo into six adorable expressive 3D cartoon stickers. Preserve its recognizable appearance, breed characteristics, fur color, markings and eyes. Show playful, sleepy, excited, confused, affectionate and surprised expressions. Soft realistic fur, charming details, white die-cut outlines, individually separated stickers, pure white background, ultra-sharp high-resolution render, no text or watermark."
+  ],
+  "sources": [],
+  "reviewed": null,
+  "downloads": []
+}

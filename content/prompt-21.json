@@ -1,0 +1,31 @@
+{
+  "id": "prompt-21",
+  "slug": "prompt-21",
+  "title": "Stickers chibi en 3D",
+  "description": "Six expressions en version chibi, de la joie au câlin avec un cœur.",
+  "type": "prompt",
+  "status": "published",
+  "language": "fr",
+  "bodyLanguage": "en",
+  "author": "Konbit AI",
+  "categories": [
+    3
+  ],
+  "subcategories": [],
+  "profiles": [
+    "Débutants",
+    "Créateurs"
+  ],
+  "level": "Débutant",
+  "tools": [],
+  "objectives": [
+    "Créer"
+  ],
+  "minutes": 5,
+  "body": [
+    "Use the uploaded photo as the only identity reference. Create six adorable 3D chibi stickers of the same person, preserving recognizable facial features, hair color and eye color. Include happy, surprised, laughing, excited, thoughtful and heart-hugging expressions. Keep the original outfit, realistic textures, soft studio lighting, thick white die-cut outlines, separate stickers evenly spaced on a pure white background. High resolution, ultra-sharp details, no text, no watermark."
+  ],
+  "sources": [],
+  "reviewed": null,
+  "downloads": []
+}

@@ -1,0 +1,36 @@
+{
+  "id": "prompt-15",
+  "slug": "prompt-15",
+  "title": "Organiser sa semaine",
+  "description": "Respecter les contraintes horaires",
+  "type": "prompt",
+  "status": "published",
+  "language": "fr",
+  "author": "Konbit AI",
+  "categories": [
+    10,
+    11,
+    2
+  ],
+  "subcategories": [
+    10
+  ],
+  "profiles": [
+    "Débutants",
+    "Éducation"
+  ],
+  "level": "Débutant",
+  "tools": [
+    "Assistant conversationnel"
+  ],
+  "objectives": [
+    "Organiser"
+  ],
+  "minutes": 5,
+  "body": [
+    "Voici [tâches], [échéances] et [créneaux]. Conserve 20 % du temps libre. Produis un tableau par jour avec durée, priorité et livrable. Si le plan déborde, liste les tâches à reporter et explique le compromis."
+  ],
+  "sources": [],
+  "reviewed": null,
+  "downloads": []
+}

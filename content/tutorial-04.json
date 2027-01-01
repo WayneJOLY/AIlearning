@@ -1,0 +1,40 @@
+{
+  "id": "tutorial-04",
+  "slug": "tutorial-04",
+  "title": "Étudier un sujet avec NotebookLM",
+  "description": "Construire une réponse justifiée par deux passages",
+  "type": "tutorial",
+  "status": "published",
+  "language": "fr",
+  "author": "Konbit AI",
+  "categories": [
+    10,
+    11
+  ],
+  "subcategories": [
+    10
+  ],
+  "profiles": [
+    "Débutants",
+    "Éducation"
+  ],
+  "level": "Débutant",
+  "tools": [
+    "NotebookLM"
+  ],
+  "objectives": [
+    "Réviser"
+  ],
+  "minutes": 20,
+  "body": [
+    "Ouvrez un carnet et ajoutez deux textes que vous avez le droit d’utiliser. Pour cet exercice, prenez deux chapitres sur un même sujet et nommez-les A et B.",
+    "Sélectionnez les sources pertinentes. Demandez « Pour chaque chapitre, relève une idée sur la consommation d’eau et indique le passage qui l’appuie. Signale toute donnée absente. »",
+    "Ouvrez les passages correspondants. Vérifiez les unités, la population et la période. Deux chiffres de périodes différentes ne suffisent pas à établir une cause.",
+    "Écrivez votre conclusion en trois lignes puis notez une limite. Si un passage manque, retirez la proposition concernée. Conservez les références pour la relecture."
+  ],
+  "sources": [
+    "https://support.google.com/gemininotebook/answer/16215270?hl=fr"
+  ],
+  "reviewed": null,
+  "downloads": []
+}

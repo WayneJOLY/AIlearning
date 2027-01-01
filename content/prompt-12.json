@@ -1,0 +1,36 @@
+{
+  "id": "prompt-12",
+  "slug": "prompt-12",
+  "title": "Comprendre une notion complexe",
+  "description": "Tester une analogie",
+  "type": "prompt",
+  "status": "published",
+  "language": "fr",
+  "author": "Konbit AI",
+  "categories": [
+    10,
+    11,
+    2
+  ],
+  "subcategories": [
+    10
+  ],
+  "profiles": [
+    "Débutants",
+    "Éducation"
+  ],
+  "level": "Débutant",
+  "tools": [
+    "Assistant conversationnel"
+  ],
+  "objectives": [
+    "Réviser"
+  ],
+  "minutes": 5,
+  "body": [
+    "Explique [notion] à une personne de niveau [niveau] avec un exemple de [domaine]. Précise où l’analogie cesse de fonctionner. Propose une situation nouvelle et attends ma tentative avant de la corriger."
+  ],
+  "sources": [],
+  "reviewed": null,
+  "downloads": []
+}

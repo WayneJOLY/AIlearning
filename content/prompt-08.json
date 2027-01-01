@@ -1,0 +1,36 @@
+{
+  "id": "prompt-08",
+  "slug": "prompt-08",
+  "title": "Résumer un document",
+  "description": "Préserver les réserves de l’auteur",
+  "type": "prompt",
+  "status": "published",
+  "language": "fr",
+  "author": "Konbit AI",
+  "categories": [
+    10,
+    11,
+    2
+  ],
+  "subcategories": [
+    10
+  ],
+  "profiles": [
+    "Débutants",
+    "Éducation"
+  ],
+  "level": "Débutant",
+  "tools": [
+    "Assistant conversationnel"
+  ],
+  "objectives": [
+    "Réviser"
+  ],
+  "minutes": 5,
+  "body": [
+    "À partir de [texte], rédige une synthèse de [longueur] mots pour [public]. Sépare thèse, arguments et limites. Indique le paragraphe de chaque affirmation et marque les informations introuvables. Termine par un désaccord possible."
+  ],
+  "sources": [],
+  "reviewed": null,
+  "downloads": []
+}

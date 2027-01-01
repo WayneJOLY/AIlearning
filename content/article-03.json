@@ -1,0 +1,43 @@
+{
+  "id": "article-03",
+  "slug": "article-03",
+  "title": "Des notes dispersées à une fiche réutilisable",
+  "description": "Retrouver une décision et sa justification à partir de ses notes",
+  "type": "article",
+  "status": "published",
+  "language": "fr",
+  "author": "Konbit AI",
+  "categories": [
+    10,
+    11
+  ],
+  "subcategories": [
+    10
+  ],
+  "profiles": [
+    "Débutants",
+    "Éducation"
+  ],
+  "level": "Débutant",
+  "tools": [
+    "Assistant conversationnel"
+  ],
+  "objectives": [
+    "Organiser"
+  ],
+  "minutes": 20,
+  "body": [
+    "Vous avez trois notes de réunion et deux versions du planning. Un résumé général peut masquer la date qui a changé. Commencez par nommer les documents selon la date et le sujet.",
+    "Créez quatre rubriques. Inscrivez la décision, sa preuve, la prochaine action et la question ouverte. Demandez à l’assistant de laisser vide toute rubrique sans preuve et de conserver les dates originales.",
+    "Exemple fictif. Le 3 mai, la classe propose un atelier le 10. Le 5 mai, la salle est réservée pour le 12. La réservation est attestée, mais le report de l’atelier reste à confirmer. Conservez les deux faits.",
+    "Recherchez la fiche une semaine plus tard par son sujet. Pouvez-vous citer la note qui justifie chaque ligne ? Déplacez les suppositions dans les questions ouvertes et indiquez qui doit répondre."
+  ],
+  "sources": [],
+  "reviewed": null,
+  "downloads": [
+    "pdf",
+    "docx",
+    "md",
+    "txt"
+  ]
+}

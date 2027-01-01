@@ -1,0 +1,31 @@
+{
+  "id": "prompt-24",
+  "slug": "prompt-24",
+  "title": "Stickers de réactions façon BD",
+  "description": "Six expressions en style pop art, avec des contours noirs et des accents rouges.",
+  "type": "prompt",
+  "status": "published",
+  "language": "fr",
+  "bodyLanguage": "en",
+  "author": "Konbit AI",
+  "categories": [
+    3
+  ],
+  "subcategories": [],
+  "profiles": [
+    "Débutants",
+    "Créateurs"
+  ],
+  "level": "Débutant",
+  "tools": [],
+  "objectives": [
+    "Créer"
+  ],
+  "minutes": 5,
+  "body": [
+    "Use the uploaded photo as identity reference. Create six dynamic comic-book reaction stickers of the same person, with recognizable facial features and original hair color. Include laughter, disbelief, excitement, embarrassment, surprise and a confident wink. Bold black outlines, expressive facial gestures, contemporary pop-art illustration, controlled red accents, white sticker borders, individual isolated compositions, clean white background, high resolution, no lettering, no watermark."
+  ],
+  "sources": [],
+  "reviewed": null,
+  "downloads": []
+}

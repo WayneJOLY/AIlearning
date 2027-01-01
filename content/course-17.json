@@ -1,0 +1,102 @@
+{
+  "id": "course-17",
+  "slug": "course-17",
+  "title": "Apprendre à apprendre avec l’IA",
+  "description": "Préparer une séance autonome et en mesurer le résultat",
+  "type": "course",
+  "status": "published",
+  "language": "fr",
+  "author": "Konbit AI",
+  "categories": [
+    10,
+    11
+  ],
+  "subcategories": [
+    10
+  ],
+  "profiles": [
+    "Débutants",
+    "Éducation"
+  ],
+  "level": "Débutant",
+  "tools": [
+    "NotebookLM"
+  ],
+  "objectives": [
+    "Réviser"
+  ],
+  "minutes": 25,
+  "body": [
+    "Définir la cible. Prenez un court texte sur les saisons. Écrivez votre explication avant de le lire. Entourez ce dont vous doutez et formulez une question vérifiable.",
+    "Rédiger une consigne. Demandez à un assistant de comparer votre réponse au texte en distinguant accord, omission et contradiction. Exigez le passage de référence. Vérifiez vous-même la première divergence.",
+    "Étudier avec NotebookLM. Importez le texte autorisé, demandez deux explications possibles et contrôlez leur origine. Si la distance au Soleil est présentée comme cause unique, recherchez le rôle de l’inclinaison de l’axe terrestre.",
+    "Mémoriser. Fermez le carnet. Dessinez deux hémisphères et expliquez leurs saisons opposées. Confrontez le dessin au texte et rédigez une carte de révision pour le lien oublié.",
+    "Organiser son système. Réservez une séance de rappel demain et une application la semaine suivante. Évaluez votre travail sur trois critères, explication autonome, preuve repérable et transfert à un cas nouveau. Reprenez le critère manquant."
+  ],
+  "sources": [
+    "https://apiv3.educationendowmentfoundation.org.uk/16-19/developing-independent-learners/metacognition-and-self-regulation",
+    "https://support.google.com/gemininotebook/answer/16215270?hl=fr",
+    "https://spaceplace.nasa.gov/seasons/en/"
+  ],
+  "reviewed": null,
+  "downloads": [],
+  "legacyLessonIds": [
+    "l1",
+    "l2",
+    "l3",
+    "l4",
+    "l5"
+  ],
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Définir la cible",
+      "lessons": [
+        {
+          "id": "l1",
+          "text": "Définir la cible. Prenez un court texte sur les saisons. Écrivez votre explication avant de le lire. Entourez ce dont vous doutez et formulez une question vérifiable."
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "title": "Rédiger une consigne",
+      "lessons": [
+        {
+          "id": "l2",
+          "text": "Rédiger une consigne. Demandez à un assistant de comparer votre réponse au texte en distinguant accord, omission et contradiction. Exigez le passage de référence. Vérifiez vous-même la première divergence."
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "title": "Étudier avec NotebookLM",
+      "lessons": [
+        {
+          "id": "l3",
+          "text": "Étudier avec NotebookLM. Importez le texte autorisé, demandez deux explications possibles et contrôlez leur origine. Si la distance au Soleil est présentée comme cause unique, recherchez le rôle de l’inclinaison de l’axe terrestre."
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "title": "Mémoriser",
+      "lessons": [
+        {
+          "id": "l4",
+          "text": "Mémoriser. Fermez le carnet. Dessinez deux hémisphères et expliquez leurs saisons opposées. Confrontez le dessin au texte et rédigez une carte de révision pour le lien oublié."
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "title": "Organiser son système",
+      "lessons": [
+        {
+          "id": "l5",
+          "text": "Organiser son système. Réservez une séance de rappel demain et une application la semaine suivante. Évaluez votre travail sur trois critères, explication autonome, preuve repérable et transfert à un cas nouveau. Reprenez le critère manquant."
+        }
+      ]
+    }
+  ]
+}

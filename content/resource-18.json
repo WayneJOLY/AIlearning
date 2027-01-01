@@ -1,0 +1,46 @@
+{
+  "id": "resource-18",
+  "slug": "resource-18",
+  "title": "Carnet pratique pour NotebookLM",
+  "description": "Documenter une séance de recherche",
+  "type": "resource",
+  "status": "published",
+  "language": "fr",
+  "author": "Konbit AI",
+  "categories": [
+    10,
+    11
+  ],
+  "subcategories": [
+    10
+  ],
+  "profiles": [
+    "Débutants",
+    "Éducation"
+  ],
+  "level": "Débutant",
+  "tools": [
+    "NotebookLM"
+  ],
+  "objectives": [
+    "Réviser"
+  ],
+  "minutes": 25,
+  "body": [
+    "Sujet ______  Question précise ______  Date ______",
+    "Source A ______  Auteur ______  Passage pertinent ______",
+    "Source B ______  Auteur ______  Passage divergent ______",
+    "Après ajout des sources, demandez une comparaison limitée aux textes. Recopiez une affirmation puis son passage exact. Verdict après relecture ______",
+    "Conclusion personnelle ______  Limite ______  Question suivante ______"
+  ],
+  "sources": [
+    "https://support.google.com/gemininotebook/answer/16215270?hl=fr"
+  ],
+  "reviewed": null,
+  "downloads": [
+    "pdf",
+    "docx",
+    "md",
+    "txt"
+  ]
+}

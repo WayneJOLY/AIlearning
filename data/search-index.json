@@ -1,1 +1,102 @@
-[]
+[
+  {
+    "id": "article-01",
+    "text": "apprendre avec l’ia sans perdre le fil expliquer une notion sans consulter le support avant de poser une question, ecrivez une phrase que vous aimeriez savoir defendre. pour le cycle de l’eau, essayez « un nuage peut se former apres une evaporation ». soulignez le lien qui vous parait obscur. planifiez un essai, observez votre raisonnement, puis evaluez le resultat. cet exercice adapte les strategies de planification, de suivi et de reflexion presentees par l’eef. reservez a l’assistant un role precis. demandez « quelle etape manque a mon explication ? pose une question sans donner la solution. » fermez le dialogue et dessinez le trajet de l’eau. rouvrez le cours pour distinguer vapeur invisible et gouttelettes. si votre schema les confond, corrigez la fleche qui mene a la condensation. recommencez avec la buee sur une vitre. votre reponse doit nommer le phenomene, expliquer le role du refroidissement et signaler ce que vous avez corrige."
+  },
+  {
+    "id": "article-02",
+    "text": "choisir un outil pour etudier ou enseigner choisir un support en fonction du travail attendu une enseignante prepare une seance sur deux recits de voyage. ses eleves doivent distinguer le temoignage direct du commentaire. le choix de l’outil depend de la preuve a produire. pour retrouver une formulation dans les recits, reunissez les textes autorises dans notebooklm. donnez a chaque texte un nom distinct. demandez deux passages contradictoires et relisez leurs paragraphes complets. pour montrer les differences au groupe, preparez une presentation dans google slides. placez une citation courte par page avec son origine, puis une question sur le point de vue. gardez les reponses dans vos notes. testez votre choix. si un eleve ne peut pas remonter au paragraphe, ajoutez un repere. si la question devoile deja la reponse, reformulez-la. retirez toute donnee personnelle avant de partager."
+  },
+  {
+    "id": "article-03",
+    "text": "des notes dispersees a une fiche reutilisable retrouver une decision et sa justification a partir de ses notes vous avez trois notes de reunion et deux versions du planning. un resume general peut masquer la date qui a change. commencez par nommer les documents selon la date et le sujet. creez quatre rubriques. inscrivez la decision, sa preuve, la prochaine action et la question ouverte. demandez a l’assistant de laisser vide toute rubrique sans preuve et de conserver les dates originales. exemple fictif. le 3 mai, la classe propose un atelier le 10. le 5 mai, la salle est reservee pour le 12. la reservation est attestee, mais le report de l’atelier reste a confirmer. conservez les deux faits. recherchez la fiche une semaine plus tard par son sujet. pouvez-vous citer la note qui justifie chaque ligne ? deplacez les suppositions dans les questions ouvertes et indiquez qui doit repondre."
+  },
+  {
+    "id": "course-17",
+    "text": "apprendre a apprendre avec l’ia preparer une seance autonome et en mesurer le resultat definir la cible. prenez un court texte sur les saisons. ecrivez votre explication avant de le lire. entourez ce dont vous doutez et formulez une question verifiable. rediger une consigne. demandez a un assistant de comparer votre reponse au texte en distinguant accord, omission et contradiction. exigez le passage de reference. verifiez vous-meme la premiere divergence. etudier avec notebooklm. importez le texte autorise, demandez deux explications possibles et controlez leur origine. si la distance au soleil est presentee comme cause unique, recherchez le role de l’inclinaison de l’axe terrestre. memoriser. fermez le carnet. dessinez deux hemispheres et expliquez leurs saisons opposees. confrontez le dessin au texte et redigez une carte de revision pour le lien oublie. organiser son systeme. reservez une seance de rappel demain et une application la semaine suivante. evaluez votre travail sur trois criteres, explication autonome, preuve reperable et transfert a un cas nouveau. reprenez le critere manquant."
+  },
+  {
+    "id": "prompt-07",
+    "text": "planifier un apprentissage obtenir un calendrier realiste j’ai [duree] pour maitriser [competence] a partir de [niveau]. pose deux questions sur mes contraintes. repartis [minutes] minutes par semaine entre pratique et correction. donne un livrable observable par seance et une solution si je manque une journee."
+  },
+  {
+    "id": "prompt-08",
+    "text": "resumer un document preserver les reserves de l’auteur a partir de [texte], redige une synthese de [longueur] mots pour [public]. separe these, arguments et limites. indique le paragraphe de chaque affirmation et marque les informations introuvables. termine par un desaccord possible."
+  },
+  {
+    "id": "prompt-09",
+    "text": "dessiner une carte mentale hierarchiser les notions utilise seulement [chapitre]. propose une racine, trois branches et deux exemples par branche. ecris une relation verbale pour chaque lien et cite son passage. laisse les branches sans preuve incompletes."
+  },
+  {
+    "id": "prompt-10",
+    "text": "preparer un expose organiser une prise de parole transforme [notes] en un expose de [duree] destine a [public]. pour chaque diapositive, fournis un titre affirmatif, une preuve et une transition orale. reserve une minute aux questions et verifie la somme des durees."
+  },
+  {
+    "id": "prompt-11",
+    "text": "fabriquer des fiches de revision creer des questions independantes transforme [cours] en huit cartes recto verso. une seule idee par carte. varie definition, application et contre-exemple. donne la reponse en une phrase et indique sa section. evite les indices dans la question."
+  },
+  {
+    "id": "prompt-12",
+    "text": "comprendre une notion complexe tester une analogie explique [notion] a une personne de niveau [niveau] avec un exemple de [domaine]. precise ou l’analogie cesse de fonctionner. propose une situation nouvelle et attends ma tentative avant de la corriger."
+  },
+  {
+    "id": "prompt-13",
+    "text": "preparer un examen identifier ses lacunes simule une epreuve de [matiere] selon [programme]. donne une question a la fois. apres chaque reponse, indique le critere satisfait et la lacune. termine par deux priorites de revision appuyees sur mes erreurs."
+  },
+  {
+    "id": "prompt-14",
+    "text": "construire un quiz progressif recevoir un retour cible cree cinq questions a partir de [texte]. commence par une question de comprehension. attends ma reponse puis cite la phrase utile. en cas d’erreur, propose un indice avant de reveler la solution."
+  },
+  {
+    "id": "prompt-15",
+    "text": "organiser sa semaine respecter les contraintes horaires voici [taches], [echeances] et [creneaux]. conserve 20 % du temps libre. produis un tableau par jour avec duree, priorite et livrable. si le plan deborde, liste les taches a reporter et explique le compromis."
+  },
+  {
+    "id": "prompt-16",
+    "text": "transformer une transcription en cours extraire des lecons verifiables decoupe [transcription] en trois lecons. pour chacune, donne un objectif, un extrait reperable et une activite corrigee. reprends seulement les horodatages fournis. liste les passages ambigus a revoir."
+  },
+  {
+    "id": "prompt-21",
+    "text": "stickers chibi en 3d six expressions en version chibi, de la joie au calin avec un cœur. use the uploaded photo as the only identity reference. create six adorable 3d chibi stickers of the same person, preserving recognizable facial features, hair color and eye color. include happy, surprised, laughing, excited, thoughtful and heart-hugging expressions. keep the original outfit, realistic textures, soft studio lighting, thick white die-cut outlines, separate stickers evenly spaced on a pure white background. high resolution, ultra-sharp details, no text, no watermark."
+  },
+  {
+    "id": "prompt-22",
+    "text": "stickers de mascotte de marque six scenes de travail avec une mascotte 3d aux couleurs de votre marque. create six original brand mascot stickers inspired by the person in the uploaded reference photo. preserve recognizable facial features and hair color. dress the character in clothing matching the brand palette [insert brand colors]. show the character working on a laptop, holding a smartphone, celebrating an achievement, presenting an idea, drinking coffee and giving a thumbs-up. premium 3d illustration, consistent character design, clean white die-cut borders, evenly spaced individual stickers, pure white background, high resolution, no text or watermark."
+  },
+  {
+    "id": "prompt-23",
+    "text": "stickers d’illustration de mode six silhouettes en pied, avec des tenues et des accessoires dans un style editorial. transform the person in the uploaded photograph into six sophisticated fashion illustration stickers. preserve recognizable facial features, age, hair color and body proportions. feature elegant editorial outfits, confident poses, stylish handbags, sunglasses and refined accessories. luxury fashion sketch aesthetic, delicate linework, sophisticated red, black and white palette, full-body compositions, shoes fully visible, white die-cut outlines, individually separated stickers on a clean white background. ultra-sharp details, no text or watermark."
+  },
+  {
+    "id": "prompt-24",
+    "text": "stickers de reactions facon bd six expressions en style pop art, avec des contours noirs et des accents rouges. use the uploaded photo as identity reference. create six dynamic comic-book reaction stickers of the same person, with recognizable facial features and original hair color. include laughter, disbelief, excitement, embarrassment, surprise and a confident wink. bold black outlines, expressive facial gestures, contemporary pop-art illustration, controlled red accents, white sticker borders, individual isolated compositions, clean white background, high resolution, no lettering, no watermark."
+  },
+  {
+    "id": "prompt-25",
+    "text": "stickers 3d d’un animal de compagnie six expressions illustrees qui reprennent les traits reconnaissables de votre animal. transform the pet from the uploaded photo into six adorable expressive 3d cartoon stickers. preserve its recognizable appearance, breed characteristics, fur color, markings and eyes. show playful, sleepy, excited, confused, affectionate and surprised expressions. soft realistic fur, charming details, white die-cut outlines, individually separated stickers, pure white background, ultra-sharp high-resolution render, no text or watermark."
+  },
+  {
+    "id": "resource-18",
+    "text": "carnet pratique pour notebooklm documenter une seance de recherche sujet ______  question precise ______  date ______ source a ______  auteur ______  passage pertinent ______ source b ______  auteur ______  passage divergent ______ apres ajout des sources, demandez une comparaison limitee aux textes. recopiez une affirmation puis son passage exact. verdict apres relecture ______ conclusion personnelle ______  limite ______  question suivante ______"
+  },
+  {
+    "id": "resource-19",
+    "text": "mon plan de travail sur sept jours planifier puis corriger une semaine de travail competence visee ______  preuve finale ______  minutes disponibles ______ jours 1 et 2. essai sans aide ______  difficulte reperee ______ jours 3 et 4. exercice cible ______  retour obtenu ______ jours 5 et 6. nouvelle situation ______  correction apportee ______ jour 7. resultat observable ______  ecart a l’objectif ______  prochaine seance ______"
+  },
+  {
+    "id": "resource-20",
+    "text": "six consignes pour mieux reviser varier les activites de revision remplacez [cours] par votre extrait autorise. comparez toujours le resultat au texte. 1. extrais de [cours] trois termes que je dois pouvoir definir sans notes. 2. pose une question sur [cours] et attends ma reponse avant de donner un indice. 3. compare ma reponse a [cours] et signale une omission precise. 4. propose un exemple inedit de la regle figurant dans [cours]. 5. donne un contre-exemple et demande-moi pourquoi il echoue selon [cours]. 6. transforme mon erreur en exercice pour demain avec un corrige separe."
+  },
+  {
+    "id": "tutorial-04",
+    "text": "etudier un sujet avec notebooklm construire une reponse justifiee par deux passages ouvrez un carnet et ajoutez deux textes que vous avez le droit d’utiliser. pour cet exercice, prenez deux chapitres sur un meme sujet et nommez-les a et b. selectionnez les sources pertinentes. demandez « pour chaque chapitre, releve une idee sur la consommation d’eau et indique le passage qui l’appuie. signale toute donnee absente. » ouvrez les passages correspondants. verifiez les unites, la population et la periode. deux chiffres de periodes differentes ne suffisent pas a etablir une cause. ecrivez votre conclusion en trois lignes puis notez une limite. si un passage manque, retirez la proposition concernee. conservez les references pour la relecture."
+  },
+  {
+    "id": "tutorial-05",
+    "text": "preparer une presentation avec un assistant et google slides creer un expose de trois diapositives choisissez un public et une decision. exemple fictif pour une classe. faut-il ouvrir la bibliotheque le mercredi ? preparez une note avec les horaires et les demandes recueillies. transmettez cette note anonymisee a un assistant. demandez trois titres sous forme de phrases, une preuve par titre et une question finale. interdisez tout chiffre absent du texte. creez une presentation vierge dans slides. consacrez une page au besoin, une a la contrainte et une a la proposition. placez les details et les sources dans les notes. presentez sans lire les pages. si la deuxieme repete la premiere, remplacez-la par la contrainte de personnel. terminez en demandant quel creneau tester."
+  },
+  {
+    "id": "tutorial-06",
+    "text": "transformer un document en carte mentale construire une carte verifiable a trois branches ajoutez un seul chapitre a votre carnet notebooklm. notez son idee centrale, choisissez carte mentale dans le chat, puis ouvrez la carte dans studio. ouvrez la carte et depliez une branche. relevez les termes exacts et retrouvez-les dans le texte. si la fonction est indisponible, demandez une liste hierarchique puis dessinez les liens. recomposez trois branches sur papier. pour un chapitre sur les plantes, essayez besoins, mecanismes et resultats. ajoutez un verbe sur chaque lien pour preciser sa signification. masquez le document et expliquez deux liens. recherchez ensuite un contre-exemple dans le chapitre. supprimez toute relation que le texte ne permet pas de justifier."
+  }
+]

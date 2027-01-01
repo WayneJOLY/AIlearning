@@ -1,0 +1,36 @@
+{
+  "id": "prompt-09",
+  "slug": "prompt-09",
+  "title": "Dessiner une carte mentale",
+  "description": "Hiérarchiser les notions",
+  "type": "prompt",
+  "status": "published",
+  "language": "fr",
+  "author": "Konbit AI",
+  "categories": [
+    10,
+    11,
+    2
+  ],
+  "subcategories": [
+    10
+  ],
+  "profiles": [
+    "Débutants",
+    "Éducation"
+  ],
+  "level": "Débutant",
+  "tools": [
+    "Assistant conversationnel"
+  ],
+  "objectives": [
+    "Réviser"
+  ],
+  "minutes": 5,
+  "body": [
+    "Utilise seulement [chapitre]. Propose une racine, trois branches et deux exemples par branche. Écris une relation verbale pour chaque lien et cite son passage. Laisse les branches sans preuve incomplètes."
+  ],
+  "sources": [],
+  "reviewed": null,
+  "downloads": []
+}

@@ -122,6 +122,48 @@
           <a class="hero-start" href="?view=explorer">Commencer</a>
         </div>
         <canvas id="network-sphere" aria-hidden="true"></canvas>
+        <template id="home-ai-draft">
+          <section class="home-band home-ai" aria-labelledby="home-ai-title">
+            <h2 id="home-ai-title">Pourquoi l’IA compte aujourd’hui</h2>
+            <p>
+              L’intelligence artificielle (IA) aide les ordinateurs à faire
+              certaines tâches. Par exemple, un outil qui a appris avec beaucoup
+              de photos de chats peut reconnaître un chat sur une nouvelle
+              photo.
+            </p>
+            <p>
+              Elle compte aujourd’hui parce qu’elle peut nous faire gagner du
+              temps, nous aider à apprendre et nous donner des idées. Voici
+              comment.
+            </p>
+            <ul class="home-grid">
+              <li>
+                <h3>À l’école</h3>
+                <p>Elle peut créer un petit quiz pour t’aider à réviser.</p>
+              </li>
+              <li>
+                <h3>À la maison</h3>
+                <p>
+                  Elle peut proposer une recette avec ce qu’il reste dans le
+                  frigo.
+                </p>
+              </li>
+              <li>
+                <h3>Au travail</h3>
+                <p>Elle peut résumer un long texte en quelques phrases.</p>
+              </li>
+              <li>
+                <h3>Dans les transports</h3>
+                <p>Elle peut proposer un chemin pour éviter les bouchons.</p>
+              </li>
+            </ul>
+            <p class="home-ai-takeaway">
+              <strong>À retenir et à partager</strong><br />
+              L’IA peut nous donner un coup de main. Elle peut aussi se tromper.
+              C’est à nous de vérifier et de décider.
+            </p>
+          </section>
+        </template>
         <section id="first-steps" aria-labelledby="first-steps-title">
           <h2 id="first-steps-title">Que voulez-vous faire ?</h2>
           <ul class="home-grid first-steps">
@@ -159,6 +201,99 @@
       >
         <h2 id="language-courses-title">Cours de langues</h2>
         <div class="formation-guides">
+          <template data-formation-draft="ann-aprann-angle.md">
+            <section
+              id="english-course"
+              class="formation-guide"
+              aria-labelledby="english-course-title"
+            >
+              <p class="formation-language">Anglais américain</p>
+              <h3 id="english-course-title" lang="ht">Ann Aprann Anglè</h3>
+              <p class="formation-meta">
+                <span>Pre-A1</span><span>Environ 60 min par séance</span>
+              </p>
+              <p>
+                Neuf prompts et une fiche quotidienne pour apprendre l’anglais
+                avec l’appui du créole haïtien.
+              </p>
+              <a
+                class="formation-download"
+                href="downloads/ann-aprann-angle.md"
+                download
+                >Télécharger le cours d’anglais (.md)</a
+              >
+              <details class="formation-instructions">
+                <summary>Comment utiliser le fichier</summary>
+                <ol>
+                  <li>
+                    Ouvrez le Markdown dans un éditeur de texte ou un lecteur
+                    Markdown.
+                  </li>
+                  <li>
+                    Copiez le prompt 00 dans le chat de votre carnet Gemini
+                    Notebook pour configurer le professeur. Choisissez les
+                    sources de la leçon et remplissez la fiche du jour.
+                  </li>
+                  <li>
+                    Copiez la fiche avec le prompt de l’activité choisie. Gardez
+                    le même thème pour le vocabulaire, l’écoute, la conversation
+                    et le quiz.
+                  </li>
+                  <li>
+                    À la fin, utilisez le prompt 08 pour faire le bilan et
+                    gardez le résumé pour la prochaine séance.
+                  </li>
+                </ol>
+              </details>
+            </section>
+          </template>
+          <template data-formation-draft="Ann-Aprann-Panyol-Semana-01.md">
+            <section
+              class="formation-guide"
+              aria-labelledby="spanish-course-title"
+            >
+              <p class="formation-language">Espagnol latino-américain</p>
+              <h3 id="spanish-course-title" lang="ht">Ann Aprann Panyòl</h3>
+              <p class="formation-meta">
+                <span>Pre-A1</span><span>Semaine 1</span
+                ><span>Env. 60 min par jour</span>
+              </p>
+              <p>
+                Sept séances avec l’appui du créole haïtien, des premières
+                salutations jusqu’à la révision de la semaine.
+              </p>
+              <a
+                class="formation-download"
+                href="downloads/Ann-Aprann-Panyol-Semana-01.md"
+                download
+              >
+                Télécharger le cours d’espagnol (.md)
+              </a>
+              <details class="formation-instructions">
+                <summary>Comment utiliser le fichier</summary>
+                <ol>
+                  <li>
+                    Ouvrez le Markdown et copiez le prompt P00 dans le chat de
+                    votre carnet Gemini Notebook pour configurer le professeur.
+                  </li>
+                  <li>
+                    Choisissez le jour dans le sommaire et lisez sa fiche (F01 à
+                    F07). Copiez ensuite le bloc de l’activité choisie, un à la
+                    fois.
+                  </li>
+                  <li>
+                    Suivez P01 à P07 pour réviser, écouter, parler, écrire et
+                    répondre au quiz. Cochez chaque activité terminée. Les
+                    phrases marquées « ERROR » sont à corriger.
+                  </li>
+                  <li>
+                    Si vous le souhaitez, utilisez P08 pour noter vos progrès.
+                    Le jour 7 sert à revoir la semaine.
+                  </li>
+                </ol>
+              </details>
+            </section>
+          </template>
         </div>
       </section>
       <h2 id="formation-catalog-title" hidden>Catalogue de formations</h2>

@@ -1,0 +1,36 @@
+{
+  "id": "prompt-11",
+  "slug": "prompt-11",
+  "title": "Fabriquer des fiches de révision",
+  "description": "Créer des questions indépendantes",
+  "type": "prompt",
+  "status": "published",
+  "language": "fr",
+  "author": "Konbit AI",
+  "categories": [
+    10,
+    11,
+    2
+  ],
+  "subcategories": [
+    10
+  ],
+  "profiles": [
+    "Débutants",
+    "Éducation"
+  ],
+  "level": "Débutant",
+  "tools": [
+    "Assistant conversationnel"
+  ],
+  "objectives": [
+    "Réviser"
+  ],
+  "minutes": 5,
+  "body": [
+    "Transforme [cours] en huit cartes recto verso. Une seule idée par carte. Varie définition, application et contre-exemple. Donne la réponse en une phrase et indique sa section. Évite les indices dans la question."
+  ],
+  "sources": [],
+  "reviewed": null,
+  "downloads": []
+}
