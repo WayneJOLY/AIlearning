@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "label": "Fondamentaux de l’IA",
+    "order": 1,
+    "active": true,
+    "color": "#00D4FF",
+    "icon": "node"
+  },
+  {
+    "id": 2,
+    "label": "Prompt Engineering",
+    "order": 2,
+    "active": true,
+    "color": "#00D4FF",
+    "icon": "node"
+  },
+  {
+    "id": 3,
+    "label": "Images et design",
+    "order": 3,
+    "active": true,
+    "color": "#00D4FF",
+    "icon": "node"
+  },
+  {
+    "id": 4,
+    "label": "Vidéo et animation",
+    "order": 4,
+    "active": true,
+    "color": "#00D4FF",
+    "icon": "node"
+  },
+  {
+    "id": 5,
+    "label": "Audio et musique",
+    "order": 5,
+    "active": true,
+    "color": "#00D4FF",
+    "icon": "node"
+  },
+  {
+    "id": 6,
+    "label": "Développement",
+    "order": 6,
+    "active": true,
+    "color": "#00D4FF",
+    "icon": "node"
+  },
+  {
+    "id": 7,
+    "label": "Automatisation et agents IA",
+    "order": 7,
+    "active": true,
+    "color": "#00D4FF",
+    "icon": "node"
+  },
+  {
+    "id": 8,
+    "label": "Business et entrepreneuriat",
+    "order": 8,
+    "active": true,
+    "color": "#00D4FF",
+    "icon": "node"
+  },
+  {
+    "id": 9,
+    "label": "Marketing et réseaux sociaux",
+    "order": 9,
+    "active": true,
+    "color": "#00D4FF",
+    "icon": "node"
+  },
+  {
+    "id": 10,
+    "label": "Éducation et apprentissage",
+    "order": 10,
+    "active": true,
+    "color": "#00D4FF",
+    "icon": "node"
+  },
+  {
+    "id": 11,
+    "label": "Productivité",
+    "order": 11,
+    "active": true,
+    "color": "#00D4FF",
+    "icon": "node"
+  },
+  {
+    "id": 12,
+    "label": "Données et IA avancée",
+    "order": 12,
+    "active": true,
+    "color": "#00D4FF",
+    "icon": "node"
+  }
+]

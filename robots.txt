@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://waynejoly.github.io/AIlearning/sitemap.xml
